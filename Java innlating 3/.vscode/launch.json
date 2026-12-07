@@ -1,0 +1,31 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Bombastic Chat Server (8888)",
+            "request": "launch",
+            "mainClass": "server.ServerApp",
+            "args": "8888",
+            "vmArgs": "",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Bombastic Player1",
+            "request": "launch",
+            "mainClass": "bombastic.Main",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Bombastic Player2",
+            "request": "launch",
+            "mainClass": "bombastic.Main",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
