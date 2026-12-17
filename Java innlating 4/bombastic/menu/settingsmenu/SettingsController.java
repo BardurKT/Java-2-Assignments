@@ -1,0 +1,32 @@
+
+package bombastic.menu.settingsmenu;
+
+import bombastic.Model;
+import javafx.scene.Scene;
+
+public class SettingsController {
+
+    private final SettingsMenu view;
+    private final Scene scene;
+
+    public SettingsController(Model model, Runnable onMainMenu) {
+
+        view = new SettingsMenu();
+
+        scene = new Scene(view, 600, 400);
+
+        view.backgroundProperty().bind(model.backgroundProperty());
+
+        view.setOnBackgroundSelected(model::setBackground);
+
+        
+        view.setOnArenaSelected(model::setArena);
+
+        
+        view.setOnMainMenu(onMainMenu);
+    }
+
+    public Scene getScene() {
+        return scene;
+    }
+}
